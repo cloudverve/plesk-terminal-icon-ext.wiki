@@ -2,11 +2,11 @@ This document descriptions how to set up Shell in a Box in a Docker container fo
 
 We're going to use Nginx to proxy the HTTPS URL for simplicity and to allow Plesk to manage the SSL (TLS) certificate.
 
-1. [Requirements](https://github.com/cloudverve/plesk-terminal-icon-ext/wiki/_new#requirements)
-2. [Add Shell in a Box Docker Container](https://github.com/cloudverve/plesk-terminal-icon-ext/wiki/_new#add-shell-in-a-box-docker-container)
-3. [Create Proxy Link](https://github.com/cloudverve/plesk-terminal-icon-ext/wiki/_new#create-proxy-link)
-5. [Block HTTP Access](https://github.com/cloudverve/plesk-terminal-icon-ext/wiki/_new#block-http-access)
-6. [Install and Configure Terminal Icon Extension](https://github.com/cloudverve/plesk-terminal-icon-ext/wiki/_new#install-and-configure-terminal-icon-extension)
+1. [Requirements](#requirements)
+2. [Add Shell in a Box Docker Container](#add-shell-in-a-box-docker-container)
+3. [Create Proxy Link](#create-proxy-link)
+5. [Block HTTP Access](#block-http-access)
+6. [Install and Configure Terminal Icon Extension](#install-and-configure-terminal-icon-extension)
 
 ## Requirements
 
