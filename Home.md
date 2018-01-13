@@ -53,7 +53,9 @@ In order to access the Shell in a Box instance through HTTPS, create an Nginx pr
    - **Port** - Make sure that the exposed port that was associated with the container is selected (it should be selected by default as there is only one).
 5. Click **OK** to add the proxy link.
 
-##### Testing
+![Docker Proxy](https://2lab.net/wp-content/uploads/2018/01/plesk-terminal-icon-ext-wiki-docker-proxy.png)
+
+### Testing
 
 Make sure that the Docker container is started and test the link you created by visiting it in a browser. Examples:
 ```
