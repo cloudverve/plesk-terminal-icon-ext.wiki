@@ -83,7 +83,7 @@ If you are using a different Linux distro/firewall, see the vendor's instruction
 1. [Download the latest release](https://github.com/cloudverve/plesk-terminal-icon-ext/releases) of the extension ZIP file.
 2. Upload the extension in Plesk as you normally would.
 3. Go to the extension's settings page.
-4. Add the **Shell in a Box** URL that you created in the [Create Proxy Link](https://github.com/cloudverve/plesk-terminal-icon-ext/wiki/_new#create-proxy-link) section above.
+4. Add the **Shell in a Box** URL that you created in the [Create Proxy Link](#create-proxy-link) section above.
 5. Click **OK** to save settings.
 
 When you click on a domain in the Plesk control panel, you should not see an icon labeled "Terminal (SSH)".
