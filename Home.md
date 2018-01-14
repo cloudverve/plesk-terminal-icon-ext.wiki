@@ -16,7 +16,7 @@ This plugin requires the [Docker extension for Plesk](https://www.plesk.com/exte
 
 I chose the [sspreitzer/shellinabox](https://hub.docker.com/r/sspreitzer/shellinabox/) image because it is convenient to use with Plesk (necessary options are exposed via environmental variables).
 
-Pull the image and add a container as you normally would in Plesk's Docker interface. When prompted for container settings, configure accordingly:
+Pull the `sspreitzer/shellinabox` image and add a container as you normally would in Plesk's Docker interface. When prompted for container settings, configure accordingly:
 
 - You may set the **Exposed Port** to any available port, or allow Plesk to assign one. _Make note of the port for later._
 - The **SIAB_SERVICE** service must be set to the fully-qualified domain name of your server (recommended) or its IP address. Example: `/:SSH:plesk1.mydomain.com`
