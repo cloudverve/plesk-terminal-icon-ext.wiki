@@ -10,7 +10,7 @@ We're going to use Nginx to proxy the HTTPS URL for simplicity and to allow Ples
 
 ## Requirements
 
-This plugin requires the [Docker extension for Plesk](https://www.plesk.com/extensions/docker/) (the free version is fine). If you do not already have it installed, download the extension or install via the Plesk Extensions admin menu.
+This extension requires the [Docker extension for Plesk](https://www.plesk.com/extensions/docker/) (the free version is fine). If you do not already have it installed, download the extension or install via the Plesk Extensions admin menu.
 
 ## Add Shell in a Box Docker Container
 
@@ -80,12 +80,12 @@ If you are using a different Linux distro/firewall, see the vendor's instruction
 
 ## Install and Configure Terminal Icon Extension
 
-1. [Download the latest release](https://github.com/cloudverve/plesk-terminal-icon-ext/releases) of the extension ZIP file.
+1. [Download the latest release](https://github.com/cloudverve/plesk-terminal-icon-ext/releases/download/1.0.0/terminal-icon-1.0-0.zip) of the extension ZIP file.
 2. Upload the extension in Plesk as you normally would.
 3. Go to the extension's settings page.
 4. Add the **Shell in a Box** URL that you created in the [Create Proxy Link](#create-proxy-link) section above.
 5. Click **OK** to save settings.
 
-When you click on a domain in the Plesk control panel, you should not see an icon labeled "Terminal (SSH)".
+When you click on a domain in the Plesk control panel, you should now see an icon labeled "Terminal (SSH)".
 
 ![Terminal (SSH) Link](https://raw.githubusercontent.com/cloudverve/plesk-terminal-icon-ext/master/_meta/screenshots/1.png)
